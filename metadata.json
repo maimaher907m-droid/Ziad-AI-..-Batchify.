@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Shot Generator .. Ziad AI.",
+  "description": "An e-commerce tool that uses Gemini to create high-end product shots. Users can upload product images, describe a background, and apply the new aesthetic to all their products.",
+  "requestFramePermissions": []
+}
